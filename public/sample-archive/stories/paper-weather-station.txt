@@ -1,0 +1,9 @@
+Title: Paper Weather Station
+Author: Owen Takahashi
+Tags: speculative, atmospheric, standalone
+Description: A mountain meteorologist refuses to decommission a century-old barometer chart recorder when its ink begins tracing tomorrow's barometric drop.
+Published: 2026-03-01
+Words: 8900
+Status: Complete
+
+Every Tuesday at nine, Kenji changed the waxed paper cylinder and carried the used sheet down the stairwell to the cedar filing cabinet.

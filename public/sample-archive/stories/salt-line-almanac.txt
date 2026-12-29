@@ -1,0 +1,18 @@
+---
+title: Salt Line Almanac
+author: Owen Takahashi
+tags:
+  - epistolary
+  - maritime
+  - historical
+description: Marginal notes recovered from a weathered shipping ledger reveal a quiet pact between three lighthouse keepers across the northern strait.
+published: 2026-02-08
+words: 11600
+status: Ongoing
+---
+
+Entry 1 — October 3rd
+Barometer falling steadily since four bells. Replaced the lens clockweight with the spare brass drum from Station C.
+
+Entry 2 — October 7th
+Received the supply dinghy parcel along with a folded page from the East Shoal almanac. Someone underlined every low tide after midnight.

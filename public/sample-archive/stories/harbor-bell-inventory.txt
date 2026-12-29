@@ -1,0 +1,10 @@
+Title: Harbor Bell Inventory
+Author: Mira Chen
+Tags: mystery, maritime, sound-design
+Summary: A municipal acoustic archivist discovers that the fog bells along the western pier were tuned to transmit coded weather warnings.
+Date: 2025-08-22
+Words: 6150
+Status: Complete
+---
+
+The third bell down the breakwater had never been cast for navigation. When struck with a felt mallet on a slack tide, its overtone lingered twelve seconds too long, flat by a quarter-tone.

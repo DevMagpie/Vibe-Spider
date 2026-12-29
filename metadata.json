@@ -1,0 +1,6 @@
+{
+  "name": "FolioIndex",
+  "description": "Scoped website and file-header indexer powered by the RelayBrowser API, with a built-in portable client-side search database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
